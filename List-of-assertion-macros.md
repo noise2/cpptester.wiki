@@ -1,4 +1,4 @@
-```BASH
+```CPP
 /**
  * Make sure the input is true
  */
