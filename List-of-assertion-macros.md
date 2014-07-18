@@ -92,6 +92,14 @@
  */
 #define NNOT_SAME_POINT(o, z) NOT_SAME(&o, &z);
 /**
+ * Makes sure if after executing the passed argument an exception will be thrown
+ */
+#define SHOULD_THROW(o) /* {CODES OMITTED...} */
+/**
+ * Makes sure if after executing the passed argument an exception does NOT get thrown
+ */
+#define SHOULD_NOT_THROW(o) /* {CODES OMITTED...} */
+/**
  * Failure assertion
  */
 #define FAIL IS_TRUE(false)
