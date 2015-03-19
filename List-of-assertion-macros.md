@@ -4,27 +4,27 @@
  */
 #define BESURE(o) assert(o)
 /**
- * Make sure the arguments are eqaul
+ * Make sure the arguments are equal
  */
 #define IS_EQUAL(o, z) BESURE(o == z)
 /**
- * Make sure the arguments are NOT eqaul
+ * Make sure the arguments are NOT equal
  */
 #define NOT_EQUAL(o, z) BESURE(o != z)
 /**
- * Make sure the arguments are eqaul
+ * Make sure the arguments are equal
  */
 #define SHOULD_BE(o, z) IS_EQUAL(o, z)
 /**
- * Make sure the arguments are NOT eqaul
+ * Make sure the arguments are NOT equal
  */
 #define SHOULD_NOT_BE(o, z) NOT_EQUAL(o, z)
 /**
- * Make sure the arguments are eqaul
+ * Make sure the arguments are equal
  */
 #define IS_SAME(o, z) IS_EQUAL(o, z)
 /**
- * Make sure the arguments are NOT eqaul
+ * Make sure the arguments are NOT equal
  */
 #define NOT_SAME(o, z) NOT_EQUAL(o, z)
 /**
@@ -42,7 +42,7 @@
 /**
  * Make sure the argument is NOT IS_EQUAL to zero
  */
-#define IS_NOT_ZERO(o) NOT_EQUAL(o, 0)
+#define NOT_ZERO(o) NOT_EQUAL(o, 0)
 /**
  * Make sure the argument is true
  */
@@ -50,7 +50,7 @@
 /**
  * Make sure the argument is NOT true
  */
-#define IS_NOT_TRUE(o) IS_EQUAL(o, false)
+#define NOT_TRUE(o) IS_EQUAL(o, false)
 /**
  * Make sure the argument is false
  */
@@ -58,7 +58,7 @@
 /**
  * Make sure the argument is NOT false
  */
-#define IS_NOT_FALSE(o) IS_EQUAL(o, true)
+#define NOT_FALSE(o) IS_EQUAL(o, true)
 /**
  * Make sure the arguments are same type
  */
@@ -74,7 +74,7 @@
 /**
  * Make sure the argument is NOT a pointer
  */
-#define IS_NOT_POINTER(o) NOT_EQUAL(typeid(o).name()[0], 'P')
+#define NOT_POINTER(o) NOT_EQUAL(typeid(o).name()[0], 'P')
 /**
  * Make sure the arguments WHICH ARE POINTERS are pointing same location
  */
@@ -134,7 +134,7 @@
 /**
  * Make sure the argument is NOT IS_EQUAL to zero
  */
-#define ASSERT_NOT_ZERO(o) IS_NOT_ZERO(o)
+#define ASSERT_NOT_ZERO(o) NOT_ZERO(o)
 /**
  * Make sure the argument is true
  */
@@ -142,7 +142,7 @@
 /**
  * Make sure the argument is NOT true
  */
-#define ASSERT_NOT_TRUE(o) IS_NOT_TRUE(o)
+#define ASSERT_NOT_TRUE(o) NOT_TRUE(o)
 /**
  * Make sure the argument is false
  */
@@ -150,7 +150,7 @@
 /**
  * Make sure the argument is NOT false
  */
-#define ASSERT_NOT_FALSE(o) IS_NOT_FALSE(o)
+#define ASSERT_NOT_FALSE(o) NOT_FALSE(o)
 /**
  * Make sure the arguments are same type
  */
@@ -166,7 +166,7 @@
 /**
  * Make sure the argument is NOT a pointer
  */
-#define ASSERT_NOT_POINTER(o) IS_NOT_POINTER(o)
+#define ASSERT_NOT_POINTER(o) NOT_POINTER(o)
 /**
  * Make sure the arguments WHICH ARE POINTERS are pointing same location
  */
